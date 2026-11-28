@@ -32,3 +32,18 @@ Semana 4
 * Documentos del profesor
 * Entregables:
   - Tabla de pitagoras 
+
+Semana 5
+* Documentos del profesor
+* Entregables:
+  - Menu modular 
+
+Semana 6
+* Documento del profesor 
+* Entregables:
+  - Certificacion
+
+Semana 7
+* Documentos del profe
+* Entregables
+  - Reto final
